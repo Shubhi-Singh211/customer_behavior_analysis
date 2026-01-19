@@ -108,3 +108,9 @@ Delivered actionable insights supported by data and visualizations.
 
 
 <img width="925" height="410" alt="image" src="https://github.com/user-attachments/assets/7abf10d8-db2b-401a-a91f-34ae5ba775af" />
+
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/8e3b5d51-676e-4048-a8d7-daa23dc5113b" />
+
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/7414620d-55e3-4aac-8137-ce0bafb88465" />
+
+
